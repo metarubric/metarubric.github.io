@@ -14,7 +14,8 @@ p { margin-bottom:1.05em; }
 .nav-links { display:flex; flex-wrap:wrap; gap:10px 24px; }
 .nav-links a { color:#d8e4ec; text-decoration:none; }
 .nav-links a:hover,.site-footer a:hover { color:var(--accent); }
-.hero-content { max-width:930px; margin:auto; padding:84px 0 94px; text-align:center; }
+.hero-content { max-width:930px; margin:auto; padding:56px 0 94px; text-align:center; }
+.venue { display:inline-block; margin-bottom:20px; padding:5px 14px; border:1px solid var(--accent); border-radius:5px; color:var(--accent); font-size:1rem; font-weight:700; line-height:1.4; letter-spacing:.06em; }
 h1 { margin-bottom:28px; font-size:clamp(2.3rem,5vw,4.1rem); line-height:1.14; letter-spacing:-.045em; }
 .authors { margin-bottom:2px; font-size:1.2rem; font-weight:600; }
 .authors span { padding:0 .4em; color:var(--accent); }
@@ -65,7 +66,7 @@ pre { margin:0; padding:18px 20px; overflow-x:auto; white-space:pre-wrap; overfl
 .footer-inner { display:flex; justify-content:space-between; gap:20px; padding-block:25px; }
 .site-footer a { text-decoration:none; }
 @media (max-width:800px) { .two-tables { grid-template-columns:minmax(0,1fr); gap:0; } }
-@media (max-width:640px) { .page-shell { width:min(100% - 32px,1120px); } .topbar { align-items:flex-start; flex-direction:column; gap:8px; } .nav-links { gap:7px 16px; } .hero-content { padding:62px 0 74px; } .section { padding-block:56px; } .method-grid { grid-template-columns:1fr; } .method-grid article { padding:22px; } .footer-inner { flex-direction:column; gap:6px; } }
+@media (max-width:640px) { .page-shell { width:min(100% - 32px,1120px); } .topbar { align-items:flex-start; flex-direction:column; gap:8px; } .nav-links { gap:7px 16px; } .hero-content { padding:36px 0 74px; } .section { padding-block:56px; } .method-grid { grid-template-columns:1fr; } .method-grid article { padding:22px; } .footer-inner { flex-direction:column; gap:6px; } }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .button { transition:none; } }
 .bibtex { overflow:hidden; border:1px solid var(--line); border-radius:8px; background:#fff; }
 .bibtex-bar { display:flex; align-items:center; justify-content:space-between; padding:8px 12px 8px 20px; border-bottom:1px solid var(--line); color:var(--muted); background:var(--wash); font-size:.9rem; font-weight:650; }
